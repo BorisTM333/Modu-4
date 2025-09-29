@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moduł 4 - Zadanie 1: Dynamiczne Typowanie</title>
+</head>
+<body>
+<h1>Moduł 4: Zadanie 1 - Analiza Typów Danych (typeof)</h1>
+
+<h2>Kod do Analizy</h2>
+<pre>
+let dane = 'JavaScript';
+console.log('1.', typeof dane, '=', dane);
+
+dane = 2024;
+console.log('2.', typeof dane, '=', dane);
+
+dane = true;
+console.log('3.', typeof dane, '=', dane);
+
+dane = null;
+console.log('4.', typeof dane, '=', dane);
+
+let nowaZmienna;
+console.log('5.', typeof nowaZmienna, '=', nowaZmienna);
+    </pre>
+
+<h2>Zadania (Odpowiedzi Teoretyczne)</h2>
+
+<p>
+    <strong>Przewidywany wynik każdej linii <code>console.log</code>:</strong>
+    <br>1. <code>string = JavaScript</code>
+    <br>2. <code>number = 2024</code>
+    <br>3. <code>boolean = true</code>
+    <br>4. <code>object = null</code>
+    <br>5. <code>undefined = undefined</code>
+</p>
+
+<p>
+    <strong>Wyjaśnienie, dlaczego <code>typeof null</code> ma taki wynik:</strong>
+    <br>Wynik <code>'object'</code> dla <code>typeof null</code> jest błędem historycznym w JavaScript, zachowanym dla kompatybilności wstecznej. Wewnętrznie, <code>null</code> miał ten sam tag typu co obiekt.
+</p>
+
+<p>
+    <strong>Praktyczny scenariusz, gdzie taka zmiana typów mogłaby być użyteczna:</strong>
+    <br>Obsługa **konfigurowalnych parametrów** z API lub w formularzach. Zmienna <code>wartosc</code> może najpierw być `string` (surowe dane wejściowe), a następnie stać się `number` lub `boolean` po konwersji i walidacji.
+</p>
+
+<p>
+    <strong>Potencjalne problemy z takim podejściem:</strong>
+    <br>Głównym problemem jest **trudność w debugowaniu** i **nieprzewidywalność**. W dużych projektach, jeśli typ zmiennej zmienia się w nieoczekiwany sposób, prowadzi to do ukrytych błędów typów.
+</p>
+
+<a href="index2.html">Przejdź do Modułu 4 - Zadanie 2</a>
+
+<script src="main.js"></script>
+<script>
+    console.log('--- WYNIKI ZADANIA 1 (Moduł 4) ---');
+    zadanie1_JS();
+</script>
+</body>
+</html>
